@@ -328,15 +328,6 @@ section{
 
 
 
-.project-card{
-    max-width:600px;
-    margin:auto;
-    background:#161616;
-    padding:30px;
-    border-radius:15px;
-    border-left:5px solid #00f5ff;
-}
-
 
 .project-card h3{
     color:#00f5ff;
@@ -350,7 +341,28 @@ section{
     line-height:1.6;
 }
 
+.projects-container{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
 
+.project-card{
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
+    margin: 0;
+    background: #161616;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #00f5ff;
+    transition: .3s;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+}
 
 .contact-info{
     text-align:center;
