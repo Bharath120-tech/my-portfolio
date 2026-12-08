@@ -293,6 +293,39 @@ section{
     color:black;
 }
 
+.skills-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill-category{
+    background: #161616;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+}
+
+.skill-category h3{
+    color: #00f5ff;
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skill-category .skill-box{
+    justify-content: center;
+}
+
+.skill-category .skill-box div{
+    padding: 12px 25px;
+    font-size: 15px;
+}
+
 
 
 .project-card{
