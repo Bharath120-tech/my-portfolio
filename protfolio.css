@@ -52,41 +52,116 @@ nav ul li a:hover{
 
 
 
-.home{
-    min-height:100vh;
-    display:flex;
-    justify-content:space-around;
-    align-items:center;
-    padding:100px 10% 50px;
-}
+/* ===== HOME - NIGEL STYLE ===== */
 
+.home{
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 8% 50px;
+    background: #0b0b0b;
+}
 
 .home-text{
-    max-width:600px;
+    flex: 1;
+    max-width: 550px;
+    text-align: left;
 }
-
 
 .home-text h1{
-    font-size:45px;
+    font-size: 55px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
 }
-
-
-.home-text h1 span{
-    color:#00f5ff;
-}
-
 
 .home-text h2{
-    margin:15px 0;
-    color:#ccc;
+    font-size: 26px;
+    color: #00f5ff;
+    margin-bottom: 20px;
 }
-
 
 .home-text p{
-    line-height:1.6;
-    color:#aaa;
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.7;
 }
 
+.home-text .btn{
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #00f5ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 15px;
+    box-shadow: 0 0 20px rgba(0,245,255,0.6);
+    transition: .3s;
+}
+
+.home-text .btn:hover{
+    transform: scale(1.05);
+}
+
+.social-icons{
+    margin-top: 25px;
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a{
+    color: #00f5ff;
+    font-size: 32px;
+    transition: .3s;
+}
+
+.social-icons a:hover{
+    transform: translateY(-5px);
+    color: white;
+}
+
+/* Right Side Round Photo - Photo la irukkuradhu maadhiri */
+.home-img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.home-img img{
+    width: 430px;
+    height: 430px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 4px solid #00f5ff;
+    box-shadow: 0 0 40px rgba(0,245,255,0.5), 0 0 80px rgba(0,245,255,0.2);
+}
+
+/* PHONE LA - Photo mela, Text keela */
+@media(max-width: 768px){
+    .home{
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 130px;
+    }
+    .home-text{
+        text-align: center;
+    }
+    .social-icons{
+        justify-content: center;
+    }
+    .home-img img{
+        width: 280px;
+        height: 280px;
+    }
+    .home-text h1{
+        font-size: 38px;
+    }
+}
 
 .btn{
     display:inline-block;
@@ -365,8 +440,6 @@ section{
 }
 
 
-/* ===== PROJECTS - FULL SCREEN LAYOUT ===== */
-
 #projects{
     padding: 80px 0; /* Section oda side gap ah thookiten */
 }
@@ -382,6 +455,7 @@ section{
   box-sizing: border-box;
 }
 
+
 /* Row Common */
 .projects-row {
   display: flex;
@@ -389,14 +463,14 @@ section{
   width: 100%;
 }
 
-/* ROW 1 - Full Screen la 1 Project */
+
 .row-one .project-card {
   width: 100%;
   flex: 1;
-  max-width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
-/* ROW 2 - Full Screen la 2 Projects */
 .row-two .project-card {
   width: 50%;
   flex: 1;
